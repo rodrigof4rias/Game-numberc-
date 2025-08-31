@@ -1,0 +1,14 @@
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\bin\Debug\net9.0\Game-numberc#.exe
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\bin\Debug\net9.0\Game-numberc#.deps.json
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\bin\Debug\net9.0\Game-numberc#.runtimeconfig.json
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\bin\Debug\net9.0\Game-numberc#.dll
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\bin\Debug\net9.0\Game-numberc#.pdb
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\Game-numberc#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\Game-numberc#.AssemblyInfoInputs.cache
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\Game-numberc#.AssemblyInfo.cs
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\Game-numberc#.csproj.CoreCompileInputs.cache
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\Game-numberc#.dll
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\refint\Game-numberc#.dll
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\Game-numberc#.pdb
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\Game-numberc#.genruntimeconfig.cache
+C:\Users\Rodrigo Farias\projetos\Game-numberc#\obj\Debug\net9.0\ref\Game-numberc#.dll
